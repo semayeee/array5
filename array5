@@ -1,0 +1,5 @@
+void swapMax(vector<int>& A, vector<int>& B){
+    int maxA = max_element(A.begin(), A.end()) - A.begin();
+    int maxB = max_element(B.begin(), B.end()) - B.begin();
+    swap(A[maxA], B[maxB]);
+}
